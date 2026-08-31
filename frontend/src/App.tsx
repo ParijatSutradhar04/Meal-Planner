@@ -816,13 +816,8 @@ export default function App() {
 
   return (
     <div className="h-full flex flex-col bg-[var(--background)] max-w-lg mx-auto">
-      {/* Main content */}
-      <div className="flex-1 overflow-hidden">
-        {screen === "planner" ? <MealPlanner /> : <Inventory />}
-      </div>
-
-      {/* Bottom nav */}
-      <div className="shrink-0 border-t border-[var(--border)] bg-[var(--card)] flex">
+      {/* Top nav */}
+      <div className="shrink-0 border-b border-[var(--border)] bg-[var(--card)] flex">
         <button
           onClick={() => setScreen("planner")}
           className={`flex-1 py-3 text-xs font-medium transition-colors flex flex-col items-center gap-0.5 ${
@@ -845,6 +840,11 @@ export default function App() {
           <span className="text-base">🧺</span>
           Inventory
         </button>
+      </div>
+
+      {/* Main content */}
+      <div className="flex-1 overflow-hidden">
+        {screen === "planner" ? <MealPlanner /> : <Inventory />}
       </div>
     </div>
   )
