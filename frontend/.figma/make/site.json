@@ -1,0 +1,10 @@
+{
+  "description": "Effortlessly plan meals and manage inventory with a user-friendly interface that allows dynamic item addition and clear visual indicators for easy tracking.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

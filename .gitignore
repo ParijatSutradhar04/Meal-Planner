@@ -1,0 +1,14 @@
+# Root-level ignores for things outside frontend/ (which has its own
+# .gitignore). frontend/, api/, db/ are all part of this one repo.
+
+.vercel/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+!.env*.example
+.DS_Store
+.vercel
+.env*
