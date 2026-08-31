@@ -648,13 +648,13 @@ function Inventory() {
                 <button
                   onClick={() => addDraft(item.id)}
                   title="Add sub-item"
-                  className="opacity-0 group-hover:opacity-100 text-xs text-[var(--primary)] hover:bg-orange-50 w-6 h-6 rounded flex items-center justify-center transition-all border border-[var(--primary)] font-bold"
+                  className="text-xs text-[var(--primary)] hover:bg-orange-50 w-6 h-6 rounded flex items-center justify-center transition-colors border border-[var(--primary)] font-bold"
                 >
                   +
                 </button>
                 <button
                   onClick={() => handleDeleteCategory(item.id)}
-                  className="opacity-0 group-hover:opacity-100 text-[var(--muted-foreground)] hover:text-red-500 text-xs w-5 h-5 flex items-center justify-center rounded transition-all"
+                  className="text-[var(--muted-foreground)] hover:text-red-500 text-xs w-5 h-5 flex items-center justify-center rounded transition-colors"
                 >
                   ✕
                 </button>
@@ -723,7 +723,7 @@ function Inventory() {
                           startReconcile(product.id, product.balance)
                         }
                         title="Set count"
-                        className="opacity-0 group-hover:opacity-100 text-[10px] text-[var(--primary)] hover:bg-orange-50 px-1.5 h-5 rounded border border-[var(--primary)] transition-all"
+                        className="text-[10px] text-[var(--primary)] hover:bg-orange-50 px-1.5 h-5 rounded border border-[var(--primary)] transition-colors"
                       >
                         set count
                       </button>
@@ -731,7 +731,7 @@ function Inventory() {
                   )}
                   <button
                     onClick={() => handleDeleteProduct(product.id)}
-                    className="opacity-0 group-hover:opacity-100 text-[var(--muted-foreground)] hover:text-red-500 text-xs w-5 h-5 flex items-center justify-center rounded transition-all"
+                    className="text-[var(--muted-foreground)] hover:text-red-500 text-xs w-5 h-5 flex items-center justify-center rounded transition-colors"
                   >
                     ✕
                   </button>
@@ -783,7 +783,7 @@ function Inventory() {
                   />
                   <button
                     onClick={() => removeDraft(item.id, draft.id)}
-                    className="opacity-0 group-hover:opacity-100 text-[var(--muted-foreground)] hover:text-red-500 text-xs w-5 h-5 flex items-center justify-center rounded transition-all"
+                    className="text-[var(--muted-foreground)] hover:text-red-500 text-xs w-5 h-5 flex items-center justify-center rounded transition-colors"
                   >
                     ✕
                   </button>
